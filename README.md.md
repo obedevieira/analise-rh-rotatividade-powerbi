@@ -34,3 +34,8 @@ Este projeto demonstra como a análise de dados pode gerar inteligência de neg�
 * Desenvolver programas de retenção direcionados aos departamentos e perfis mais suscetíveis à rotatividade.
 * Implementar pesquisas de satisfação e clima para identificar e endereçar problemas específicos.
 * Otimizar o processo de integração e o acompanhamento de novos colaboradores para aumentar a retenção.
+
+## Autor
+Este projeto foi desenvolvido por **Obede Vieira dos Santos**.
+
+* **LinkedIn**: [https://www.linkedin.com/in/obede-vieira-dos-santos-981303324](https://www.linkedin.com/in/obede-vieira-dos-santos-981303324)
